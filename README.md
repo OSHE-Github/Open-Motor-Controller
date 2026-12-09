@@ -1,7 +1,10 @@
+![Project State](https://img.shields.io/badge/Project_State-Functional_Prototype-yellow)
+![License](https://img.shields.io/badge/Licence-GNU%20GPL%20v3-red)
+
 # Open-Motor-Controller
 Open-Source Hardware Enterprise, open-source motor controller to be functional with many types of electric and hybrid vehicles
 
-![Hero photo of the assembled motor controller](docs/images/hero-photo.jpg)
+![Need a good photo of project to go here and link](docs/images/hero-photo.jpg)
 
 ## Project description
 
