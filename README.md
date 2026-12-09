@@ -1,12 +1,56 @@
 # Open-Motor-Controller
 Open-Source Hardware Enterprise, open-source motor controller to be functional with many types of electric and hybrid vehicles
 
-### Insert Picture Here
+![Hero photo of the assembled motor controller](docs/images/hero-photo.jpg)
 
 ## Project description
 
-## Methodology section explaining the design decisions that went into it
+---
 
-## BOM
+## Design Decisions & Methodology
+Methodology section explaining the design decisions that went into it
 
-## Instructions for how to recreate the project
+### 1. XXXX
+* **Choice:** [Something here]
+* **Why:** [Something here]
+* **Modding Note:** [Add something here if necessary otherwise delete]
+
+---
+
+## Bill of Materials (BOM)
+| Component | Spec / Value | Qty | Est. Cost | Notes / Substitutions |
+| :--- | :--- | :---: | :---: | :--- |
+| PCB | 2-layer, 2oz copper | 1 | $5.00 | Gerber files in `/hardware` |
+| MOSFETs | [e.g., IRFB4110] | 6 | $12.00 | Any TO-220 FET with <10mΩ Rds(on) |
+| Bulk Capacitor | [e.g., 470uF 63V Low-ESR] | 2 | $2.00 | Must be rated ≥1.5x max supply voltage |
+| Current Shunt | [e.g., 0.005Ω 2W] | 1 | $1.50 | Adjust gain in `config.h` if changed |
+| Heatsink | [e.g., TO-220 clip-on] | 6 | $3.00 | Required for loads over 15A |
+
+### Tools Required
+- [ ] Soldering iron
+- [ ] Multimeter
+- [ ] Bench Power Supply
+- [ ] ST-Link V2
+- [ ] USB cable
+- [ ] etc.
+
+---
+
+## Build & Setup Instructions
+> [!CAUTION]
+> High voltage elements were used and high RPM motors are used
+
+Instructions for how to recreate the project
+### Step 1: Order & Prep the PCB
+1. Download schematic from xxx
+2. Upload schematic to xxx
+
+### Step 2: Solder the Components
+1. Solder this
+2. Solder that
+3. Solder whatever else
+
+### Step 3. Flash the Firmware
+1. Download firmware from xxx
+2. Upload firmware to xxx
+3. Change these settings
