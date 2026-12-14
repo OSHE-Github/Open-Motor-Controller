@@ -100,14 +100,15 @@ Methodology section explaining the design decisions that went into it
 - [ ] Multimeter
 - [ ] Bench Power Supply
 - [ ] ST-Link V2
-- [ ] USB cable
-- [ ] etc.
+- [ ] USB C cable
+- [ ] Computer/Laptop
+- [ ] Wench/Ratchet Wrench set
 
 ---
 
 ## Build & Setup Instructions
 > [!CAUTION]
-> High voltage elements were used and high RPM motors are used
+> High voltage elements were used and high RPM motors are used. When working with these elements it is important to wear proper PPE and ensure moving elements are secured well.
 
 Instructions for how to recreate the project
 ### Step 1: Order & Prep the PCB
