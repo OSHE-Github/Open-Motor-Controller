@@ -49,18 +49,29 @@ Methodology section explaining the design decisions that went into it
 
 Instructions for how to recreate the project
 ### Step 1: Order & Prep the PCB
-1. Download schematic from xxx
-2. Upload schematic to xxx
+1. Download pcb gerbers from github
+2. Upload to jlcPCB or PCBway or whatever you use
+3. order components in BOM from digikey
 
 ### Step 2: Solder the Components
-1. Solder this
-2. Solder that
-3. Solder whatever else
+1. solder the components onto the pcb per the schematic
 
 ### Step 3. Flash the Firmware
-1. Download firmware from xxx
-2. Upload firmware to xxx
-3. Change these settings
+1. Download oshe_vesc.hex and upload it using a stLink
+2. connect to the board via usbC and use vesc tool to change settings and check status
+
+### Step 4. The inverter stuff
+1. open the inverter and remove the original control board the only thing needed is the fet boards, current sensors, and the large capacitor
+2. modify the current sensors to use JST-PH 3 pin connectors
+3. connect the fet boards and current sensors to the control boards using the updated wiring and original wiring for the fet boards
+
+### Step 5. it works?
+1. after connecting a motor connect power to the inverter 30-60v for testing using a current limited supply
+2. connect 12v to the control board
+3. use the FOC learn in vesc tool to test if it works
+4. if its not working its most likely the current sensors, use "terminal_phase_map 20 0.05" in terminal to test the current sensors
+
+if it still isnt working idk just test stuff
 
 ## What's missing?
 This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. 
