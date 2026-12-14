@@ -13,10 +13,14 @@ Open-Source Hardware Enterprise, open-source motor controller to be functional w
 ## Design Decisions & Methodology
 Methodology section explaining the design decisions that went into it
 
-### 1. XXXX
-* **Choice:** [Something here]
-* **Why:** [Something here]
-* **Modding Note:** [Add something here if necessary otherwise delete]
+### 1. Open Inverter Project vs VESC
+* **Choice:** One of our initial design choices we faced was the decision to base our design off of the Open Inverter Project or VESC design, both open-source motor controller projects. 
+* **Why:** Initially we began the project planning on taking reference from the Openinverter. This was because it had some benefits of being specific to automotive inverters which we were planning to test our project with, it integrated precharge sequencing logic, and it had native support for resolver feedback. However, we eventually switched over to using VESC as our reference. This was because VESC was much more extensively documented compared to Openinverter, VESC firmware would allow for the use of the VESC tool for a GUI, and it is natively compatible with standard STM32 chips compared to the Openinverter non-standard variants. Ultimately the VESC firmware allowed us to reference a much better documented project, work with more standard components, and utilize open-source tools that allow for easier testing and setup of the motor controller. 
+
+### 2. XXXX
+* **Choice:**
+* **Why:**
+* Modding **Note:** [Add something here if necessary otherwise delete]
 
 ---
 
