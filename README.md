@@ -61,3 +61,6 @@ Instructions for how to recreate the project
 1. Download firmware from xxx
 2. Upload firmware to xxx
 3. Change these settings
+
+## What's missing?
+This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. 
