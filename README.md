@@ -2,11 +2,14 @@
 ![License](https://img.shields.io/badge/Licence-GNU%20GPL%20v3-red)
 
 # Open-Motor-Controller
-Open-Source Hardware Enterprise, open-source motor controller to be functional with many types of electric and hybrid vehicles
 
 <img src="Motor_Controller_Photo.jpeg" alt="Motor controller attached to inverter and motor" width="850">
 
-## Project description
+## Project Description
+
+**Open Motor Controller** is a low-cost, open-source driver board designed to replace the proprietary control boards inside used electric and hybrid vehicle (EV/HEV) inverters. Salvaged automotive inverters are inexpensive and highly capable, but their locked-down factory electronics make them difficult to repurpose. This board provides a flexible, well-documented alternative compatible with multiple common automotive inverter platforms across a wide range of low voltages.
+
+By handling three-phase motor control, system monitoring, and external control interfaces within defined voltage and current limits, Open Motor Controller makes high-power inverter hardware accessible for electric go-karts, DIY EVs, variable frequency drives (VFDs), power rectification, and renewable energy applications.
 
 ---
 
