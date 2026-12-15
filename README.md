@@ -4,7 +4,7 @@
 # Open-Motor-Controller
 Open-Source Hardware Enterprise, open-source motor controller to be functional with many types of electric and hybrid vehicles
 
-![Need a good photo of project to go here and link](docs/images/hero-photo.jpg)
+<img src="Motor_Controller_Photo.jpeg" alt="Motor controller attached to inverter and motor" width="850">
 
 ## Project description
 
