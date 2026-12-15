@@ -107,6 +107,8 @@ Methodology section explaining the design decisions that went into it
 - [ ] USB C cable
 - [ ] Computer/Laptop
 - [ ] Wench/Ratchet Wrench set
+- [ ] VESC Tool (https://vesc-project.com/vesc_tool)
+- [ ] VS Code or other program editor
 
 ---
 
