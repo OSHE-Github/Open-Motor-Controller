@@ -118,31 +118,35 @@ By handling three-phase motor control, system monitoring, and external control i
 Instructions for how to recreate the project
 ### Step 1: Order & Prep the PCB
 1. Download pcb gerbers from github
-2. Upload to jlcPCB or PCBway or whatever you use
-3. order components in BOM from digikey
+2. Upload to jlcPCB or PCBway or another board production site
+3. Order components in BOM from digikey or other part distributor
 
 ### Step 2: Solder the Components
-1. solder the components onto the pcb per the schematic
+1. Solder the components onto the PCB per the schematic details
 
 ### Step 3. Flash the Firmware
-1. Download oshe_vesc.hex and upload it using a stLink
-2. connect to the board via usbC and use vesc tool to change settings and check status
+1. Download oshe_vesc.hex and upload it using a STLink
+2. Connect to the board via usbC and use the Vesc Tool to change settings and check status
 
 ### Step 4. The inverter stuff
-1. open the inverter and remove the original control board the only thing needed is the fet boards, current sensors, and the large capacitor
-2. modify the current sensors to use JST-PH 3 pin connectors
-3. connect the fet boards and current sensors to the control boards using the updated wiring and original wiring for the fet boards
+1. Open the inverter and remove the original control board. The only thing needed is the fet boards, current sensors, and the large capacitor
+2. Modify the current sensors to use JST-PH 3 pin connectors
+3. Connect the fet boards and current sensors to the control boards using the updated wiring and original wiring for the fet boards
 
-### Step 5. it works?
-1. after connecting a motor connect power to the inverter 30-60v for testing using a current limited supply
-2. connect 12v to the control board
-3. use the FOC learn in vesc tool to test if it works
-4. if its not working its most likely the current sensors, use "terminal_phase_map 20 0.05" in terminal to test the current sensors
+### Step 5. Power Connections and VESC Tool setup
+1. After connecting a motor connect power to the inverter 30-60V for testing using a current limited supply
+2. Connect 12V to the control board
+3. Use the FOC learn in Vesc Tool to test if it works
+4. If its not working its most likely the current sensors, use "terminal_phase_map 20 0.05" in terminal to test the current sensors
 
-if it still isnt working idk just test stuff
+If the motor is still not functioning, check through the VESC settings to make sure configuration is correct.
+
+*To reiterate this project is still under construction and test. Some elements may have not been fully tested or not functioning as expected. Additional troubleshooting and setup will be documented as project faces issues and the best configuration is identified.*
 
 ## Safety Procedure
 Start by choosing a location that is open without the ability to conduct electricity or easily catch fire. Put on PPE(the safety glasses and rubber gloves) and have a fire extinguisher nearby should any unexpected issues arise. Secure the motor to a testing surface either using bolts and nuts to attack it to a large piece of plywood (2 foot x 2 foot) or clamping it down to a testing bench. Before connecting power ensure all connections are correct against the building instructions, if wires appear to be loose resolder them before further testing. Over uncovered connection points cover  them with pieces of electrical tape. After ensuring all connections are correct, set the power to the minimum in the user interface. Before starting the motor ensure that there is space (at least 1.5 feet) between anyone and the motor. Connect the power source and run the code, should an issue occur stop the code, back away and use the fire extinguisher should a fire occur, wait at least 10 minutes after the motor stops spinning before approaching to disconnect the battery then the motor. Only work on the system when it is disconnected from the battery or motor.
+
+Moving parts of this project such as the motor will cease function as its default fail-state. Loss of communication or power will stop the motor from function. High powered components such as the large capacitors will hold charge and should be left to discharge before interacting.
 
 ## What's missing?
 This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. 
