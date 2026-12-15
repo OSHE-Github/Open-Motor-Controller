@@ -15,7 +15,6 @@ By handling three-phase motor control, system monitoring, and external control i
 ---
 
 ## Design Decisions & Methodology
-Methodology section explaining the design decisions that went into it
 
 ### 1. Open Inverter Project vs VESC
 * **Choice:** One of our initial design choices we faced was the decision to base our design off of the Open Inverter Project or VESC design, both open-source motor controller projects. 
@@ -114,7 +113,7 @@ Methodology section explaining the design decisions that went into it
 
 ## Build & Setup Instructions
 > [!CAUTION]
-> High voltage elements were used and high RPM motors are used. When working with these elements it is important to wear proper PPE and ensure moving elements are secured well.
+> High voltage elements were used, and high RPM motors are used. When working with these elements it is important to wear proper PPE (Safety Glasses and Rubber Gloves), ensure moving elements are secured well, and keep emergency equipment like fire extinguishers and first-aid kits nearby.
 
 Instructions for how to recreate the project
 ### Step 1: Order & Prep the PCB
@@ -141,6 +140,9 @@ Instructions for how to recreate the project
 4. if its not working its most likely the current sensors, use "terminal_phase_map 20 0.05" in terminal to test the current sensors
 
 if it still isnt working idk just test stuff
+
+## Safety Procedure
+Start by choosing a location that is open without the ability to conduct electricity or easily catch fire. Put on PPE(the safety glasses and rubber gloves) and have a fire extinguisher nearby should any unexpected issues arise. Secure the motor to a testing surface either using bolts and nuts to attack it to a large piece of plywood (2 foot x 2 foot) or clamping it down to a testing bench. Before connecting power ensure all connections are correct against the building instructions, if wires appear to be loose resolder them before further testing. Over uncovered connection points cover  them with pieces of electrical tape. After ensuring all connections are correct, set the power to the minimum in the user interface. Before starting the motor ensure that there is space (at least 1.5 feet) between anyone and the motor. Connect the power source and run the code, should an issue occur stop the code, back away and use the fire extinguisher should a fire occur, wait at least 10 minutes after the motor stops spinning before approaching to disconnect the battery then the motor. Only work on the system when it is disconnected from the battery or motor.
 
 ## What's missing?
 This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. 
