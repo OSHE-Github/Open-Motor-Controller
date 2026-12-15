@@ -2,6 +2,7 @@
 ![License](https://img.shields.io/badge/Licence-GNU%20GPL%20v3-red)
 
 # Open-Motor-Controller
+Developed under the Michigan Technological University Open Source Hardware Enterprise (oshe.io).
 
 <img src="Motor_Controller_Photo.jpeg" alt="Motor controller attached to inverter and motor" width="850">
 
