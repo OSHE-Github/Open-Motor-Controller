@@ -149,4 +149,8 @@ Start by choosing a location that is open without the ability to conduct electri
 Moving parts of this project such as the motor will cease function as its default fail-state. Loss of communication or power will stop the motor from function. High powered components such as the large capacitors will hold charge and should be left to discharge before interacting.
 
 ## What's missing?
-This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. 
+This project is only in its first semester of work and is not yet complete. What is currently here are our initial implementations which may have required some modifications from documents containing wiring or designs. This project will be continued into Spring of 2027 and completed then with full documentation that is accurate to our design. Our design will meet all quality standards and feature a clean look that is fully functional under repeated tests. The documentation will also clearly explain each step necessary in detail for recreation.
+
+## Quality Standards
+Here is a link to our quality standards of our project as of the Fall semester of 2026.
+https://docs.google.com/spreadsheets/d/16wcf_hDCbGqDCjawfbDXIlanGk3w-VTTcZpI0uHG2A0/edit?usp=sharing
