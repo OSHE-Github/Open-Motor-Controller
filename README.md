@@ -154,3 +154,7 @@ This project is only in its first semester of work and is not yet complete. What
 ## Quality Standards
 Here is a link to our quality standards of our project as of the Fall semester of 2026.
 https://docs.google.com/spreadsheets/d/16wcf_hDCbGqDCjawfbDXIlanGk3w-VTTcZpI0uHG2A0/edit?usp=sharing
+
+## Checklist for Project ENT 4950/60
+Here is a link to our ENT 4950/60 checkoff list for the Fall semester of 2026.
+https://docs.google.com/document/d/1Ag63-UO84opPw2Pj514QPLeaMcOA9cD4ad69DrnaGGc/edit?usp=sharing
